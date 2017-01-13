@@ -1,5 +1,7 @@
 Welcome:
+
 Rules:
+
 Send pull requests before merging
 
 No spam and jokes, no fun
