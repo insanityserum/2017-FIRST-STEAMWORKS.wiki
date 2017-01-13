@@ -1,4 +1,6 @@
 Pull requests IN PROGRESS
 
-https://help.github.com/articles/about-pull-requests/
+[How to do pull requests](https://help.github.com/articles/about-pull-requests/)
+
+[Trello](https://trello.com/b/9rCeFi45/sonic-squirrels-2930)
 
