@@ -4,3 +4,6 @@ Pull requests IN PROGRESS
 
 [Trello](https://trello.com/b/9rCeFi45/sonic-squirrels-2930)
 
+
+[Linda(programming resource)](https://www.lynda.com)
+
